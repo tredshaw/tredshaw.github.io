@@ -17,6 +17,10 @@
       {
         "label": "Voices",
         "href": "#voices"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog/"
       }
     ],
     "cta": "Join the waitlist"
@@ -128,6 +132,10 @@
           {
             "label": "About",
             "href": "/#method"
+          },
+          {
+            "label": "Blog",
+            "href": "/blog/"
           },
           {
             "label": "Contact",

@@ -30,7 +30,7 @@ dev-notes.md
 # Claude Code local settings + worktrees
 .claude/
 
-# Live site = landing page only. Orphaned v1 pages + blog stay local, never pushed.
+# Live site = landing page + blog. Orphaned v1 pages stay local, never pushed.
 /src/pages/about.astro
 /src/pages/contact.astro
 /src/pages/features.astro
@@ -38,11 +38,9 @@ dev-notes.md
 /src/pages/thankyou.astro
 /src/pages/download.astro
 /src/pages/old/
-/src/pages/blog.astro
-/src/pages/blog/
-/src/content/blog/
 /src/content/team/
 
 # Copy admin is local-only (run via `npm run dev`) — never deployed/public for security.
 # NB: src/data/copy.json stays tracked so the live build can read it.
 /src/pages/admin.astro
+/src/pages/admin/

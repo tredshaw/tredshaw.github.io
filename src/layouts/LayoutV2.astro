@@ -6,12 +6,12 @@ export interface Props {
   title: string;
   description?: string;
   noindex?: boolean;
+  image?: string;
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
-const resolvedImageWithDomain = new URL("/opengraph.png", Astro.site).toString();
-
-const { title, description = "Eddy removes the anxiety from swimming.", noindex = false } = Astro.props;
+const { title, description = "Eddy removes the anxiety from swimming.", noindex = false, image = "/opengraph.png" } = Astro.props;
+const resolvedImageWithDomain = new URL(image, Astro.site).toString();
 ---
 
 <!DOCTYPE html>
@@ -50,7 +50,7 @@ const { title, description = "Eddy removes the anxiety from swimming.", noindex 
           image: resolvedImageWithDomain,
         },
         image: {
-          alt: "Eddy Homepage Screenshot",
+          alt: image === "/opengraph.png" ? "Eddy Homepage Screenshot" : title,
         },
       }}
     />

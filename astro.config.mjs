@@ -5,6 +5,7 @@ import sitemap from "@astrojs/sitemap";
 import icon from "astro-icon";
 import fs from "node:fs";
 import path from "node:path";
+import { blogWriter } from "./scripts/blog-writer.mjs";
 
 // Dev-only endpoint so the local /admin page can save copy.json in any browser.
 // `apply: "serve"` means it only runs under `npm run dev`, never in the build/deploy.
@@ -42,7 +43,7 @@ export default defineConfig({
     assetsPrefix: '',
   },
   vite: {
-    plugins: [copyWriter],
+    plugins: [copyWriter, blogWriter],
   },
 
   // GitHub pages always has a trailing slash - can remove if i change host to 'never'

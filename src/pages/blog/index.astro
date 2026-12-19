@@ -1,0 +1,66 @@
+---
+import LayoutV2 from "@layouts/LayoutV2.astro";
+import Nav from "@components/v2/Nav.astro";
+import Footer from "@components/v2/Footer.astro";
+import { getPosts } from "@utils/posts";
+
+const posts = await getPosts();
+
+// A true squircle (superellipse), as a clip-path that works in every browser.
+const N = 5;
+const STEPS = 160;
+const axis = (v: number) => (50 + 50 * Math.sign(v) * Math.abs(v) ** (2 / N)).toFixed(2) + "%";
+const squircle = `polygon(${Array.from({ length: STEPS }, (_, i) => {
+  const t = (i / STEPS) * 2 * Math.PI;
+  return `${axis(Math.cos(t))} ${axis(Math.sin(t))}`;
+}).join(",")})`;
+---
+
+<LayoutV2 title="Blog — Eddy" description="Gentle reads on swimming without the fear.">
+  <Nav home={false} />
+  <main class="blog">
+    <div class="wrap">
+      <h1>Blog</h1>
+      {posts.length === 0 && <p class="empty">The first posts are on their way.</p>}
+      <ul class="posts" style={`--squircle:${squircle}`}>
+        {posts.map(({ slug, data }) => (
+          <li>
+            <a href={`/blog/${slug}/`}>
+              <div class="tile">
+                {data.cover
+                  ? <img src={data.cover} alt="" loading="lazy" />
+                  : <img src="/logo.png" alt="" class="mark" />}
+              </div>
+              <h2>{data.title}</h2>
+              <p>{data.draft && <b>Draft · </b>}{data.description}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </main>
+  <Footer />
+</LayoutV2>
+
+<style>
+  .blog { padding: calc(82px + clamp(40px, 6vw, 76px)) 0 clamp(70px, 9vw, 120px); min-height: 70svh; }
+  h1 { font-size: clamp(2.6rem, 5vw, 3.8rem); line-height: 1.05; }
+  .empty { margin: 20px 0 0; color: var(--fg-2); }
+
+  .posts { list-style: none; margin: clamp(32px, 4vw, 52px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 44px 24px; }
+  .posts a { display: block; border-radius: 26px; }
+  .posts a:focus-visible { outline: 2px solid var(--teal); outline-offset: 8px; }
+
+  .tile { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; clip-path: var(--squircle); background: linear-gradient(150deg, var(--ocean-2), var(--ocean-3) 60%, var(--aqua-br)); }
+  .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur) var(--ease); }
+  .tile img.mark { width: 38%; height: 38%; object-fit: contain; }
+  .posts a:hover img { transform: scale(1.04); }
+
+  h2 { font-size: 21px; line-height: 1.22; margin: 18px 0 0; overflow-wrap: break-word; transition: color var(--dur) var(--ease); }
+  .posts a:hover h2 { color: var(--teal); }
+  .posts p { font-size: 15.5px; line-height: 1.55; color: var(--fg-2); margin: 7px 0 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .posts p b { font-weight: 600; color: var(--teal); }
+
+  @media (max-width: 940px) { .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .posts { grid-template-columns: 1fr; } }
+</style>

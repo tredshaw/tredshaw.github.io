@@ -3,28 +3,40 @@
 // Styles are global in src/styles/v2.css. Interaction JS lives in index.astro.
 import copy from "@data/copy.json";
 const { nav } = copy;
+
+// Pages other than the landing page have no hero, so the nav stays in its solid
+// "scrolled" state and section links point back to the landing page.
+const { home = true } = Astro.props;
+const to = (href: string) => (!home && href.startsWith("#") ? `/${href}` : href);
 ---
 
-<nav class="nav" id="nav">
+<nav class:list={["nav", { scrolled: !home }]} id="nav">
   <div class="wrap"><div class="nav-inner">
-    <a href="#top" class="brand" aria-label="Eddy home">
+    <a href={home ? "#top" : "/"} class="brand" aria-label="Eddy home">
       <span class="mark"><img src="/logo.png" alt="" /></span>
       <span class="name">{nav.brand}</span>
     </a>
     <div class="nav-links">
-      {nav.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      {nav.links.map((l) => <a href={to(l.href)}>{l.label}</a>)}
     </div>
     <div class="nav-cta">
-      <button id="themeToggle" aria-label="Toggle dark/light mode">
+      {home && (<button id="themeToggle" aria-label="Toggle dark/light mode">
         <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-      </button>
-      <a href="#waitlist" class="btn btn-nav">{nav.cta}</a>
+      </button>)}
+      <a href={to("#waitlist")} class="btn btn-nav">{nav.cta}</a>
       <button class="hamb" id="hamb" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
     </div>
   </div></div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  {nav.links.map((l) => <a href={l.href} data-close>{l.label}</a>)}
-  <a href="#waitlist" class="btn btn-primary" data-close>{nav.cta}</a>
+  {nav.links.map((l) => <a href={to(l.href)} data-close>{l.label}</a>)}
+  <a href={to("#waitlist")} class="btn btn-primary" data-close>{nav.cta}</a>
 </div>
+{!home && (
+  <script is:inline>
+    document.getElementById("hamb").addEventListener("click", function () {
+      document.getElementById("mobileMenu").classList.toggle("open");
+    });
+  </script>
+)}
