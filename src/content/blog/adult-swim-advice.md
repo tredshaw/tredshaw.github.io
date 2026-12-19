@@ -1,9 +1,15 @@
 ---
 title: "Most adult swim advice starts in the wrong place, so here are the 3 things that actually matter (with drills)"
-description: "Most adult beginners are told to fix 100's of things with their technique at once, making it impossible to think about improving just one.\n\nI swam at a national level for 15 years and almost none of what I was taught is what an adult learning to swim needs to hear first, like \"focus on your catch at X degrees\". If these 3 things underneath it all are broken, then no amount of arm recovery adjustment will fix your form and help you speed up - but if these 3 things are right, your stroke can fix itself and you can instantly become more confident in the water, allowing you the breathing room (excuse the pun) to work on those small technical adjustments to get those key seconds back.\n\nAfter my last post I found myself mentioning these things a lot, so I thought it would be useful to have one reference to refer people to. A lot of confidence issues stemmed from the breathing portion of the stroke, and these are the exact drills I'd recommend to combine to help.\n\nThink of it as a pyramid: body position as the base, then rotation, then breathing, in that order, where you build the basics first. If you have any questions feel free to message me @hi.toby on Instagram - I'm happy to help!"
+description: "Most adult beginners are told to fix 100s of things with their technique at once, making it impossible to think about improving just one. Here are the 3 things to get right first."
 date: 2026-12-19
 draft: false
 ---
+
+I swam at a national level for 15 years and almost none of what I was taught is what an adult learning to swim needs to hear first, like "focus on your catch at X degrees". If these 3 things underneath it all are broken, then no amount of arm recovery adjustment will fix your form and help you speed up - but if these 3 things are right, your stroke can fix itself and you can instantly become more confident in the water, allowing you the breathing room (excuse the pun) to work on those small technical adjustments to get those key seconds back.
+
+I found myself mentioning these things a lot, so I thought it would be useful to have one reference to refer people to. A lot of confidence issues stemmed from the breathing portion of the stroke, and these are the exact drills I'd recommend to combine to help.
+
+Think of it as a pyramid: body position as the base, then rotation, then breathing, in that order, where you build the basics first. If you have any questions feel free to message me @hi.toby on Instagram - I'm happy to help!
 
 ## 1. Body Position
 
@@ -11,10 +17,10 @@ I always like to say "imagine a piece of string running through the centre of yo
 
 Almost every adult I've coached underestimates how far off this they are - usually because their legs are sinking and they don't know it. The fix is to overcorrect.
 
-Try pushing you bum to the ceiling, engage your core, and tilt your head down further than feels right (during training last night, I noticed that if your pool is shallow and the bottom gives a reflection, you can try to look yourself in the eyes). If you can record yourself when you try to overcorrect, you might notice it is in fact in the correct position. Side note: as with all things it takes time and may take a few tries to notice what the correct position feels like.
+Try pushing your bum to the ceiling, engage your core, and tilt your head down further than feels right (during training last night, I noticed that if your pool is shallow and the bottom gives a reflection, you can try to look yourself in the eyes). If you can record yourself when you try to overcorrect, you might notice it is in fact in the correct position. Side note: as with all things it takes time and may take a few tries to notice what the correct position feels like.
 
 **Drill Recommendation: Streamline Kicking on your back**
-Place your hands above your head in a pencil shape and squeeze your arms to your ears. Keep your head facing directly straight at the ceiling, and engage that core to try to push your abs and pelvis up to being almost out of the water. This forces your core to learn the correct position, and means you don't have to worry about breathing. It also means you can more easily notice if your legs are sinking, and hence teaches you to flutter kick - which is what stops the dreaded scissor kicking and banana body that drags your hips down**. Don't worry if** your body rocks slightly side to side, that just comes with natural flutter kicking motion.
+Place your hands above your head in a pencil shape and squeeze your arms to your ears. Keep your head facing directly straight at the ceiling, and engage that core to try to push your abs and pelvis up to being almost out of the water. This forces your core to learn the correct position, and means you don't have to worry about breathing. It also means you can more easily notice if your legs are sinking, and hence teaches you to flutter kick - which is what stops the dreaded scissor kicking and banana body that drags your hips down. Don't worry if your body rocks slightly side to side, that just comes with natural flutter kicking motion.
 
 If your kick is scissoring, try putting a pull buoy between your legs (thighs), and kick from the knees down only. It sounds odd but will show you how little you need to move your legs, as well as help with floating.
 
@@ -44,12 +50,12 @@ If you have these first 2 locked in, this should be a lot easier than you might 
 
 When you do turn for air, make sure to keep the correct body position and engage core - it should naturally fit in to exactly when your body is rotating. Instead of locking your head, you let it rotate with your body. This would mean almost all of your body is rotated.
 
-Some top tips are rotate your head perfectly along one axis (think around that string we talked about earlier) and try to keep one goggle in the water. The former you might need to once again overcorrect for - you may think your looking directly to the side, but you may be looking slightly backward, therefore looking to the side and slightly forward might help. For the latter, this is usually said without context. This generally means "focus on keeping your head flat on top of the water, and just rotate it" - no yaw or pitch i.e. raising your forehead or looking backwards.
+Some top tips are rotate your head perfectly along one axis (think around that string we talked about earlier) and try to keep one goggle in the water. The former you might need to once again overcorrect for - you may think you're looking directly to the side, but you may be looking slightly backward, therefore looking to the side and slightly forward might help. For the latter, this is usually said without context. This generally means "focus on keeping your head flat on top of the water, and just rotate it" - no yaw or pitch i.e. raising your forehead or looking backwards.
 
-*For example:* When you want to breathe to the right, your body is in perfect position, and you rotate to the right, but this time rotate your head too. As you do this, your left arm should be in it's most outstretched position in front of you, and your right arm recovering above you head - almost as if it's opening a porthole for you to breathe through. As your arm then passes it's highest point and goes to enter the water, your bodies already naturally rotating with your head to it's centre position, and your head returns to it's locked position until it's time to breathe again.
+*For example:* When you want to breathe to the right, your body is in perfect position, and you rotate to the right, but this time rotate your head too. As you do this, your left arm should be in its most outstretched position in front of you, and your right arm recovering above your head - almost as if it's opening a porthole for you to breathe through. As your arm then passes its highest point and goes to enter the water, your body's already naturally rotating with your head to its centre position, and your head returns to its locked position until it's time to breathe again.
 
 **Drill Recommendation: One arm swimming**
-This is one of my favourites as it syncs all of the previous skills together. Start on your front with both arms outstretched and start flutter kicking. Pull with one arm until it's by your side. As you do that, rotate your full body, including your head to that side. Then recover your arm over the top - for the first half of that recovery, rotate your head that little bit more it might need to get your mouth out the water. As your arm reaches the top of its arc, you then got to place your arm back in the water and as you do so, rotate your head back as well as your body. This should return you to the flat position with 2 arms out in front of you.
+This is one of my favourites as it syncs all of the previous skills together. Start on your front with both arms outstretched and start flutter kicking. Pull with one arm until it's by your side. As you do that, rotate your full body, including your head to that side. Then recover your arm over the top - for the first half of that recovery, rotate your head that little bit more it might need to get your mouth out the water. As your arm reaches the top of its arc, you then go to place your arm back in the water and as you do so, rotate your head back as well as your body. This should return you to the flat position with 2 arms out in front of you.
 
 The reason I love this drill is because it allows you to not panic and think about the other side of your body doing the same but half a stroke behind, i.e. as you pull with one arm the other will be recovering over the top
 
@@ -59,4 +65,4 @@ Some final words of encouragement: don't worry if it's not perfect first time - 
 
 If you can do one length feeling just as fresh at the end as when you started that's a win. I hope these drills help you with your foundations and give you that extra confidence you need in the water to not panic, allowing you to focus on loving swimming.
 
-If you have any questions feel free to message me or ask away in the comments - happy to look at videos if anyone wants!
+If you have any questions feel free to message me - happy to look at videos if anyone wants!
